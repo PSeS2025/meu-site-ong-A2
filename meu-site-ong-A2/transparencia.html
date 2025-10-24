@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Transparência - ONG Esperança</title>
+  
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="transparencia-page">
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1>ONG Esperança</h1>
+      <p>Transformando vidas através da solidariedade</p>
+    </div>  
+
+    <nav class="navbar" aria-label="Navegação principal">
+      <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="voluntariado.html">Voluntariado</a></li>
+        <li><a href="doacoes.html">Doações</a></li>
+        <li><a href="transparencia.html" class="active">Transparência</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Relatórios Financeiros</h1>    
+
+    <section aria-labelledby="graficos">
+      <h3 id="graficos">Gráficos</h3>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Recursos por projeto</h4>
+          <canvas id="grafico-recursos" width="300" height="300" aria-label="Gráfico pizza mostrando distribuição de recursos" role="img"></canvas>
+        </div>
+
+        <div class="card">
+          <h4>Evolução de voluntários</h4>
+          <canvas id="grafico-voluntarios" width="300" height="300" aria-label="Gráfico de linha mostrando voluntários ao longo do tempo" role="img"></canvas>
+        </div>
+
+        <div class="card">
+          <h4>Impacto social</h4>
+          <canvas id="impacto-social" width="300" height="300" aria-label="Gráfico de barras mostrando o impacto social por região" role="img"></canvas>
+        </div>
+      </div>    
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 ONG Esperança - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/graficos.js" defer></script>
+</body>
+</html>

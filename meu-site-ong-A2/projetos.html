@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contato - ONG Esperança</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="projetos-page">
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1>ONG Esperança</h1>
+      <p>Transformando vidas através da solidariedade</p>
+    </div>  
+    <nav class="navbar" aria-label="Navegação principal">
+      <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html" class="active">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="voluntariado.html">Voluntariado</a></li>
+        <li><a href="doacoes.html">Doações</a></li>
+        <li><a href="transparencia.html">Transparência</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Enfrentamento à Exploração</h1>
+    <p>Lista de projetos e descrições</p>
+
+    <h2>Galeria Completa</h2>
+    <div class="gallery" id="gallery" aria-label="Galeria completa"></div>
+
+    <script>
+      const imagens = [
+        "18demaio.jpg",
+        "18demaiofoto2.jpg",
+        "acolhimentocriança.jpg",
+        "bebêsfoto1.jpg",
+        "criançaecomputador.jpg",
+        "criançaetablet.jpg",
+        "criança-mãos-dadas.jpg",
+        "criançasacompanhadas.jpg",
+        "criançasfelizes.jpg",
+        "criançasfoto1.jpg",
+        "dadosdevítimas.jpg",
+        "denuncie_disque100.jpg",
+        "desenhomenina.png",
+        "diga_nao_ao_abuso_e_exploracao.jpg",
+        "disque100.jpg",
+        "imagem-mensagem.jpg",
+        "juntos.jpg",
+        "maninatriste.jpg",
+        "meninajanela.jpg",
+        "mensagem.jpg",
+        "mensagem-abuso-crianças-adolescentes.jpg",
+        "mensagem-bonequinha.jpg",
+        "ursinhos-mensagem.jpg",
+        "vítima-online.jpg"
+      ];
+
+      const galeria = document.getElementById("gallery");
+
+      imagens.forEach((arquivo, index) => {
+        const figure = document.createElement("figure");
+        const picture = document.createElement("picture");
+        const img = document.createElement("img");
+
+        img.src = `assets/images/${arquivo}`;
+        img.alt = `Projeto ${index + 1}`;
+        img.loading = "lazy";
+
+        picture.appendChild(img);
+        figure.appendChild(picture);
+
+        const caption = document.createElement("figcaption");
+        caption.textContent = `Projeto ${index + 1}`;
+        figure.appendChild(caption);
+
+        galeria.appendChild(figure);
+      });
+    </script>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 ONG Esperança - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

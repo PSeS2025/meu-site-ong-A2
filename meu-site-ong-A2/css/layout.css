@@ -1,0 +1,42 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-2);
+}
+
+/* 🧱 Grid 12 colunas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+}
+
+/* Breakpoints responsivos */
+@media (max-width: 1200px) { .grid { grid-template-columns: repeat(8, 1fr); } }
+@media (max-width: 992px)  { .grid { grid-template-columns: repeat(6, 1fr); } }
+@media (max-width: 768px)  { .grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 576px)  { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 400px)  { .grid { grid-template-columns: 1fr; } }
+
+/* Header */
+header {
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; /* centraliza horizontalmente também */
+  background-color: #0b8457;
+  padding: var(--space-3); /* adiciona espaçamento interno */
+  min-height: 200px; /* dá uma altura mínima visualmente agradável */
+}
+
+/* Footer */
+footer {
+  background: var(--color-neutral-900);
+  color: white;
+  text-align: center;
+  padding: var(--space-3);
+  font-size: var(--font-size-sm);
+}

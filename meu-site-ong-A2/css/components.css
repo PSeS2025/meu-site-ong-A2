@@ -1,0 +1,154 @@
+/* ======== NAVBAR ======== */
+.navbar {
+  background: var(--color-neutral-700);
+  color: #fff;
+  padding: var(--space-2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.menu li { position: relative; }
+
+.menu a {
+  display: block;
+  padding: 12px 20px;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: var(--color-secondary);
+}
+
+/* Submenu */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--color-neutral-900);
+  list-style: none;
+  min-width: 200px;
+  border-radius: 0 0 6px 6px;
+  z-index: 1000;
+}
+
+.has-submenu:hover .submenu,
+.has-submenu:focus-within .submenu {
+  display: block;
+}
+
+/* ======== RESPONSIVO ======== */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: var(--color-neutral-900);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: var(--space-2);
+  }
+
+  .menu.active { display: flex; }
+  .menu-toggle { display: block; }
+
+  /* Submenus se abrem tocando no item pai */
+  .submenu {
+    position: static;
+    background: var(--color-neutral-700);
+    margin-left: var(--space-2);
+  }
+}
+
+/* ======== CARDS ======== */
+.card {
+  background: var(--color-neutral-50);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: var(--space-3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+/* ======== BOTÕES ======== */
+.button {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+.button:hover { background: var(--color-primary-dark); }
+
+.button:disabled {
+  background: var(--color-neutral-700);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.alert.success { background: var(--color-accent); color: #fff; }
+.alert.error { background: var(--color-danger); color: #fff; }
+.alert.warning { background: var(--color-warning); color: #fff; }
+
+/* ======== BADGES ======== */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: var(--font-size-sm);
+  border-radius: 12px;
+  background: var(--color-secondary);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ======== FORMULÁRIOS ======== */
+input, textarea, select {
+  width: 100%;
+  padding: var(--space-2);
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: 6px;
+  font-size: var(--font-size-md);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(30,136,229,0.2);
+}
+
+/* Validação visual */
+input:invalid {
+  border-color: var(--color-danger);
+}
+input:valid {
+  border-color: green;
+}
